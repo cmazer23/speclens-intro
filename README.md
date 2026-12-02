@@ -1,6 +1,6 @@
 # Publish the SpecLens introduction
 
-This folder contains a static product introduction, not the AI application. Team/contact details are omitted as requested.
+This folder contains a static product introduction, not the AI application. SpecLens is developed by Mazton, with team members Charles Mazick and Zander Poston. The introduction includes reviewer feedback, development improvements, and the current 50 MB per-file upload limit.
 
 ## Upload these files
 
